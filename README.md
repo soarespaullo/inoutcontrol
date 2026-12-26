@@ -3,7 +3,7 @@
   <a href="https://www.sqlite.org/" target="_blank"><img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"></a>
   <img src="https://img.shields.io/badge/Self--Hosted-2185D0?style=for-the-badge&logo=linux&logoColor=white" alt="Self-Hosted">
   <a href="https://github.com/soarespaullo/inoutcontrol" target="_blank"><img src="https://img.shields.io/github/repo-size/soarespaullo/InOutControl?label=Reposit%C3%B3rio&style=for-the-badge&logo=github&logoColor=white" alt="Tamanho do Repositório"></a>
-  <a href="https://github.com/soarespaullo/InOutControl/blob/main/LICENSE" target="_blank"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="Licença MIT"></a>
+  <a href="https://github.com/soarespaullo/inoutcontrol/blob/main/LICENSE" target="_blank"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="Licença MIT"></a>
   <a href="https://liberapay.com/soarespaullo/" target="_blank"><img src="https://img.shields.io/badge/Liberapay-Apoiar-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay"></a>
 </div>
 
