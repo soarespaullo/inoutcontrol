@@ -27,16 +27,20 @@ Ele oferece recursos de cadastro de peças e usuários, controle de movimentaç�
 
 ---
 
-## 🖼️ Screenshots
+## 📸 Screenshots
+
+<div align="center">
 
 ### Dashboard
-![Dashboard](screenshot/dashboard.png)
+<img src="screenshot/dashboard.png" alt="Dashboard do InOutControl" width="85%">
 
-### Cadastro de Peças
-![Cadastro de Peças](screenshot/pecas.png)
+<br><br>
 
-### Movimentação
-![Movimentação](screenshot/movimentacao.png)
+| Peças | Movimentações |
+| :---: | :---: |
+| <img src="screenshot/pecas.png" alt="Cadastro de Peças" width="100%"> | <img src="screenshot/movimentacao.png" alt="Controle de Movimentações" width="100%"> |
+
+</div>
 
 ---
 
